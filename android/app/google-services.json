@@ -1,0 +1,134 @@
+{
+  "project_info": {
+    "project_number": "841411120436",
+    "project_id": "khan-9ad85",
+    "storage_bucket": "khan-9ad85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841411120436:android:4c46910b14446c877be961",
+        "android_client_info": {
+          "package_name": "com.company.firenoteapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl3hD3E8bPUMsOiebgJH2EvvTFlY1v7A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841411120436:android:492238698ca438d47be961",
+        "android_client_info": {
+          "package_name": "com.example.firebase_note_ap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl3hD3E8bPUMsOiebgJH2EvvTFlY1v7A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841411120436:android:c22fee2825ba6f8a7be961",
+        "android_client_info": {
+          "package_name": "com.example.firebase_note_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841411120436-uedn98jb0dmi0bkdatsa1q1n1i2pev75.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_note_app",
+            "certificate_hash": "6b36c8ad6fb05524733975e9ecde4e762e5bc196"
+          }
+        },
+        {
+          "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl3hD3E8bPUMsOiebgJH2EvvTFlY1v7A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841411120436:android:2055568e3905cbec7be961",
+        "android_client_info": {
+          "package_name": "com.example.simple_note_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl3hD3E8bPUMsOiebgJH2EvvTFlY1v7A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841411120436-32qa4msv4793ogl47n94j13gb15itop8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
